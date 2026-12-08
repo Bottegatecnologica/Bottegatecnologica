@@ -4,7 +4,7 @@ Independent blockchain investigator. I trace stolen funds across mixers, bridges
 
 Essays, case notes and a glossary of investigation terms: [anfossi.systems](https://anfossi.systems)
 
-**Why most of my work isn't here.** The core investigation and forensic tooling I build (deterministic tracing engine, bridge and DEX interpreters, pattern classifiers, report automation) runs on live casework and stays private: client confidentiality and evidentiary chains come first.
+**Why most of my work isn't here.** Some of my tools were built for clients and belong to them; others are my own IP. Neither is public.
 
 Here are the tools and research I can open: investigation tools you can run on your own cases, and Web3 experiments.
 
