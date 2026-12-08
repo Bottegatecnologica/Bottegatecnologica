@@ -15,8 +15,8 @@ Here are the tools and research I can open: investigation tools you can run on y
 
 ## Web3 R&D
 
-- **[Schrödinger Box](https://github.com/Schrodinger-s-DAO/Wormhole-schrodinger-box)**: an NFT that bundles assets from several chains into one transferable object, built on Wormhole. [Live on testnet](LINK).
-- **[Atomic Barter](https://github.com/Bottegatecnologica/Atomic-Barter-Protocol)**: intermediary-free, asset-to-asset swaps with no price denomination, settled atomically through on-chain escrow. [Live on testnet](LINK).
-- **OffshoreDAO**: earlier work, on [Devpost](LINK).
+- **[Schrödinger Box](https://github.com/Schrodinger-s-DAO/Wormhole-schrodinger-box)**: an NFT that bundles assets from several chains into one transferable object, built on Wormhole. [Live on testnet](https://schrodinger-s-dao.github.io/Wormhole-schrodinger-box/).
+- **[Atomic Barter](https://github.com/Bottegatecnologica/Atomic-Barter-Protocol)**: intermediary-free, asset-to-asset swaps with no price denomination, settled atomically through on-chain escrow. [Live on testnet](https://bottegatecnologica.github.io/Atomic-Barter-Protocol/).
+- **OffshoreDAO**: earlier work, on [Devpost](https://devpost.com/software/dynamic-nfts-to-achieve-cross-collection-interoperable-items).
 
 [LinkedIn](https://www.linkedin.com/in/guglielmo-anfossi/) · [anfossi.systems](https://anfossi.systems)
