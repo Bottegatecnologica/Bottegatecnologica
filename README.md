@@ -6,7 +6,7 @@ Essays, case notes and a glossary of investigation terms: [anfossi.systems](http
 
 **Why most of my work isn't here.** The core investigation and forensic tooling I build (deterministic tracing engine, bridge and DEX interpreters, pattern classifiers, report automation) runs on live casework and stays private: client confidentiality and evidentiary chains come first.
 
-What you see here is the other half: open investigations you can re-run, and Web3 R&D I can share publicly.
+Here are the tools and research I can open: investigation tools you can run on your own cases, and Web3 experiments.
 
 ## Open investigation tools
 
