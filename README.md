@@ -1,15 +1,22 @@
-## Guglielmo Anfossi
+# Guglielmo Anfossi
 
-Blockchain investigator and product builder. I trace and recover stolen cryptocurrency across mixers, bridges, and DeFi, and build the systems that make investigations faster and reproducible to evidentiary standards.
+Independent blockchain investigator. I trace stolen funds across mixers, bridges and DeFi, and build the systems that make investigations faster and reproducible to evidentiary standards.
 
-**Why most of my work isn't here.** My business IP and the core investigation and forensic tooling I build (deterministic tracing engine, bridge/DEX interpreters, pattern classifiers, report automation) are proprietary and stay private: they run on live casework, client confidentiality, and evidentiary chains that can't be open-sourced at this stage. 
+Essays, case notes and a glossary of investigation terms: [anfossi.systems](https://anfossi.systems)
 
-What you see in this account is the other half: open Web3 R&D and protocol design I can share publicly.
+**Why most of my work isn't here.** The core investigation and forensic tooling I build (deterministic tracing engine, bridge and DEX interpreters, pattern classifiers, report automation) runs on live casework and stays private: client confidentiality and evidentiary chains come first.
 
-**Public work**
+What you see here is the other half: open investigations you can re-run, and Web3 R&D I can share publicly.
 
-- **Schrödinger Box**: an NFT that bundles heterogeneous assets across chains into one transferable object (A web3 transferable asset folder). [Live on testnet](https://schrodinger-s-dao.github.io/Wormhole-schrodinger-box/), built over Wormhole.
-- **Atomic Barter**: intermediary-free, asset-to-asset swaps with no price denomination. On-chain escrow with atomic settlement. [Live on testnet.](https://bottegatecnologica.github.io/Atomic-Barter-Protocol/)
-- **OffshoreDao**: Older work [Devpost](https://devpost.com/software/dynamic-nfts-to-achieve-cross-collection-interoperable-items)
+## Open investigation tools
 
-linkedin.com/in/sincronik : anfossi.systems
+- **[Marionette Light](https://github.com/Bottegatecnologica/Marionette_Light)**: maps who deploys, administers and signs a set of smart contracts, not where the money went. Starting from known contracts it climbs deployers, proxy admins, roles and Safe signers, then looks for the same addresses on other chains. Every edge is one on-chain fact with its evidence; same input, same tree. Runs locally with your own Etherscan key. [Tutorial](https://bottegatecnologica.github.io/Marionette_Light/) · Write-up: [The Strings Stay Public](https://anfossi.systems/writing/the-strings-stay-public-why-tracing-is-not-enough/).
+- **[polyscanner](https://github.com/Bottegatecnologica/polyscanner)**: flags wallets that may have traded on inside information on Polymarket, using public data only. One command re-runs everything. Write-up: [Looking for Insiders on Polymarket](https://anfossi.systems/writing/looking-for-insiders-on-polymarket/).
+
+## Web3 R&D
+
+- **[Schrödinger Box](https://github.com/Schrodinger-s-DAO/Wormhole-schrodinger-box)**: an NFT that bundles assets from several chains into one transferable object, built on Wormhole. [Live on testnet](LINK).
+- **[Atomic Barter](https://github.com/Bottegatecnologica/Atomic-Barter-Protocol)**: intermediary-free, asset-to-asset swaps with no price denomination, settled atomically through on-chain escrow. [Live on testnet](LINK).
+- **OffshoreDAO**: earlier work, on [Devpost](LINK).
+
+[LinkedIn](https://www.linkedin.com/in/guglielmo-anfossi/) · [anfossi.systems](https://anfossi.systems)
